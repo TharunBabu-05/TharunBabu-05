@@ -1,3 +1,13 @@
+<p align="center">
+  <a href="https://github.com/TharunBabu-05">
+    <img src="assets/hero.svg" alt="Tharun Babu - Embedded Systems, FPGA and Edge AI" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="100%">
+</p>
+
 # 💫 About Me:
 <img align="right" width="380" src="https://github.com/TharunBabu-05/TharunBabu-05/blob/main/hardware.gif?raw=true" alt="Developer Animation">
 
@@ -13,6 +23,144 @@
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/tharunuuu_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/tharunbabuv/) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/tharun_babu) 
+
+<!-- CONTRIBUTIONS_START -->
+<p align="center">
+  <a href="https://github.com/TharunBabu-05?tab=pull-requests">
+    <img src="assets/contributions.svg?v=202612221655" alt="Live contribution telemetry: all authored pull requests" width="100%">
+  </a>
+</p>
+
+**47 authored pull requests** across **11 repositories** — **23 merged** · **22 open** · **2 closed unmerged**.
+
+| Repository | Merged | Open | Closed | Total |
+| :--- | ---: | ---: | ---: | ---: |
+| [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) | 19 | 0 | 0 | **19** |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | 0 | 11 | 1 | **12** |
+| [arduino/arduino-ide](https://github.com/arduino/arduino-ide) | 0 | 4 | 0 | **4** |
+| [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype) | 0 | 3 | 0 | **3** |
+| [tinydesk-project/tinydesk](https://github.com/tinydesk-project/tinydesk) | 2 | 0 | 0 | **2** |
+| [rizinorg/rizin](https://github.com/rizinorg/rizin) | 0 | 2 | 0 | **2** |
+| [SiliconLabsSoftware/community-creations](https://github.com/SiliconLabsSoftware/community-creations) | 1 | 0 | 0 | **1** |
+| [TharunBabu-05/moon_walker](https://github.com/TharunBabu-05/moon_walker) | 1 | 0 | 0 | **1** |
+| [priyadarshinir2228/Kernel-Optimisation-for-Encoder](https://github.com/priyadarshinir2228/Kernel-Optimisation-for-Encoder) | 0 | 1 | 0 | **1** |
+| [rizinorg/rizin-testbins](https://github.com/rizinorg/rizin-testbins) | 0 | 1 | 0 | **1** |
+| [TharunBabu-05/RISC-V_CPU](https://github.com/TharunBabu-05/RISC-V_CPU) | 0 | 0 | 1 | **1** |
+| **Total** | **23** | **22** | **2** | **47** |
+
+<sub>Auto-synced from the GitHub API on 2026-12-22 16:55 UTC by <a href="scripts/update_profile.py">scripts/update_profile.py</a>. Includes merged, open (pending review), and closed pull requests.</sub>
+
+<details>
+<summary><b>Browse all 47 authored pull requests (merged · open · closed)</b></summary>
+
+#### [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) — 19 merged
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#13087](https://github.com/espressif/arduino-esp32/pull/13087) | fix(fs): return zero available bytes beyond EOF | 🟢 Merged | 2026-11-06 |
+| [#13085](https://github.com/espressif/arduino-esp32/pull/13085) | fix(hash): retain size_t limits when hashing streams | 🟢 Merged | 2026-11-06 |
+| [#13084](https://github.com/espressif/arduino-esp32/pull/13084) | fix(hash): preserve SHA3 domain separator at padding boundaries | 🟢 Merged | 2026-11-06 |
+| [#13079](https://github.com/espressif/arduino-esp32/pull/13079) | fix(webserver): reject slashes in suffixed URI arguments | 🟢 Merged | 2026-11-05 |
+| [#13078](https://github.com/espressif/arduino-esp32/pull/13078) | fix(core): preserve aliased String sources during concat | 🟢 Merged | 2026-11-05 |
+| [#13077](https://github.com/espressif/arduino-esp32/pull/13077) | fix(core): handle minimum signed integers in conversion helpers | 🟢 Merged | 2026-11-05 |
+| [#13044](https://github.com/espressif/arduino-esp32/pull/13044) | fix(network): stop stream writes after short sends | 🟢 Merged | 2026-10-28 |
+| [#13043](https://github.com/espressif/arduino-esp32/pull/13043) | fix(webserver): count actual POST body bytes | 🟢 Merged | 2026-10-28 |
+| [#13042](https://github.com/espressif/arduino-esp32/pull/13042) | fix(dns): bound question parsing to UDP packet | 🟢 Merged | 2026-10-28 |
+| [#13041](https://github.com/espressif/arduino-esp32/pull/13041) | fix(core): initialize IPAddress string parsing state | 🟢 Merged | 2026-10-28 |
+| [#13040](https://github.com/espressif/arduino-esp32/pull/13040) | feat(network): support IPv6 DNS configuration | 🟢 Merged | 2026-10-28 |
+| [#13039](https://github.com/espressif/arduino-esp32/pull/13039) | fix(network): derive network info from interface IP | 🟢 Merged | 2026-10-28 |
+| [#13038](https://github.com/espressif/arduino-esp32/pull/13038) | fix(network): validate SoftAP config before stopping DHCP | 🟢 Merged | 2026-10-28 |
+| [#13022](https://github.com/espressif/arduino-esp32/pull/13022) | fix(network): select UDP socket family from destination | 🟢 Merged | 2026-10-24 |
+| [#13021](https://github.com/espressif/arduino-esp32/pull/13021) | fix(eeprom): include string terminators in write bounds | 🟢 Merged | 2026-10-24 |
+| [#13020](https://github.com/espressif/arduino-esp32/pull/13020) | fix(mdns): free cached query results during shutdown | 🟢 Merged | 2026-10-24 |
+| [#13019](https://github.com/espressif/arduino-esp32/pull/13019) | fix(httpclient): count actual bytes read during stream uploads | 🟢 Merged | 2026-10-24 |
+| [#13018](https://github.com/espressif/arduino-esp32/pull/13018) | fix(network): report accepted bytes in NetworkUDP buffer writes | 🟢 Merged | 2026-10-24 |
+| [#12968](https://github.com/espressif/arduino-esp32/pull/12968) | fix(WebServer): qualify fs::FS in ETagFunction to fix build with othe… | 🟢 Merged | 2026-10-05 |
+
+#### [microsoft/vscode](https://github.com/microsoft/vscode) — 0 merged · 11 open · 1 closed
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#354542](https://github.com/microsoft/vscode/pull/354542) | Clarify TabInputWebview view type documentation | 🟡 Open | 2026-12-22 |
+| [#354539](https://github.com/microsoft/vscode/pull/354539) | Fix Markdown preview handling of bare title elements | 🟡 Open | 2026-12-22 |
+| [#352118](https://github.com/microsoft/vscode/pull/352118) | Add on-demand Markdown workspace link validation | 🟡 Open | 2026-12-05 |
+| [#352116](https://github.com/microsoft/vscode/pull/352116) | Add a Markdown heading link picker | 🟡 Open | 2026-12-05 |
+| [#352115](https://github.com/microsoft/vscode/pull/352115) | Make the integrated terminal tab toolbar customizable | 🟡 Open | 2026-12-05 |
+| [#352112](https://github.com/microsoft/vscode/pull/352112) | Allow custom CSS data to replace the built-in provider | 🟡 Open | 2026-12-05 |
+| [#352111](https://github.com/microsoft/vscode/pull/352111) | Show reference CodeLens for exported JavaScript and TypeScript object properties | 🟡 Open | 2026-12-05 |
+| [#352016](https://github.com/microsoft/vscode/pull/352016) | Dispose the theme registry extension point handler | 🟡 Open | 2026-12-04 |
+| [#352014](https://github.com/microsoft/vscode/pull/352014) | Refresh workbench CSS when contributed theme colors change | 🟡 Open | 2026-12-04 |
+| [#352013](https://github.com/microsoft/vscode/pull/352013) | Match the browser color scheme to the web workbench theme | 🟡 Open | 2026-12-04 |
+| [#352011](https://github.com/microsoft/vscode/pull/352011) | Preserve keyboard focus when multi-file diffs refresh | 🟡 Open | 2026-12-04 |
+| [#352015](https://github.com/microsoft/vscode/pull/352015) | Select a stopped debug frame when only disassembly is available | 🔴 Closed | 2026-12-04 |
+
+#### [arduino/arduino-ide](https://github.com/arduino/arduino-ide) — 0 merged · 4 open
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#2983](https://github.com/arduino/arduino-ide/pull/2983) | Match saved monitor settings on complete ID tokens | 🟡 Open | 2026-11-16 |
+| [#2982](https://github.com/arduino/arduino-ide/pull/2982) | Keep Serial Monitor lengths consistent after truncation | 🟡 Open | 2026-11-16 |
+| [#2981](https://github.com/arduino/arduino-ide/pull/2981) | Detect changes to the proxy port | 🟡 Open | 2026-11-16 |
+| [#2980](https://github.com/arduino/arduino-ide/pull/2980) | Preserve full compiler error column numbers | 🟡 Open | 2026-11-16 |
+
+#### [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype) — 0 merged · 3 open
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#8434](https://github.com/monkeytypegame/monkeytype/pull/8434) | fix(custom themes): show errors when editing or deleting fails (@TharunBabu-05) | 🟡 Open | 2026-09-29 |
+| [#8432](https://github.com/monkeytypegame/monkeytype/pull/8432) | impr(a11y): add accessible names to icon-only buttons (@TharunBabu-05) | 🟡 Open | 2026-09-29 |
+| [#8431](https://github.com/monkeytypegame/monkeytype/pull/8431) | fix(opposite-shift): shift stuck when both shifts are held (@TharunBabu-05) | 🟡 Open | 2026-09-29 |
+
+#### [tinydesk-project/tinydesk](https://github.com/tinydesk-project/tinydesk) — 2 merged
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#2](https://github.com/tinydesk-project/tinydesk/pull/2) | Test the widgets and the Editor's undo and redo | 🟢 Merged | 2026-10-03 |
+| [#1](https://github.com/tinydesk-project/tinydesk/pull/1) | mqtt status: name the TLS handshake state | 🟢 Merged | 2026-10-03 |
+
+#### [rizinorg/rizin](https://github.com/rizinorg/rizin) — 0 merged · 2 open
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#6841](https://github.com/rizinorg/rizin/pull/6841) | elf: fix `R_386_PC8` relocation patching on x86-32 | 🟡 Open | 2026-10-05 |
+| [#6840](https://github.com/rizinorg/rizin/pull/6840) | Skip a missing sflib.h in `rz-gg` with a warning | 🟡 Open | 2026-10-04 |
+
+#### [SiliconLabsSoftware/community-creations](https://github.com/SiliconLabsSoftware/community-creations) — 1 merged
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#89](https://github.com/SiliconLabsSoftware/community-creations/pull/89) | Add MiniFace SiWG917 Wi-Fi application | 🟢 Merged | 2026-10-16 |
+
+#### [TharunBabu-05/moon_walker](https://github.com/TharunBabu-05/moon_walker) — 1 merged
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#1](https://github.com/TharunBabu-05/moon_walker/pull/1) | Hide .codex folder from repository | 🟢 Merged | 2026-10-30 |
+
+#### [priyadarshinir2228/Kernel-Optimisation-for-Encoder](https://github.com/priyadarshinir2228/Kernel-Optimisation-for-Encoder) — 0 merged · 1 open
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#1](https://github.com/priyadarshinir2228/Kernel-Optimisation-for-Encoder/pull/1) | Add precision study, workload stats, and correctness tests for team.E… | 🟡 Open | 2026-11-24 |
+
+#### [rizinorg/rizin-testbins](https://github.com/rizinorg/rizin-testbins) — 0 merged · 1 open
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#314](https://github.com/rizinorg/rizin-testbins/pull/314) | elf: add x86_relocs_pc8.o for R_386_PC8 patching test | 🟡 Open | 2026-10-05 |
+
+#### [TharunBabu-05/RISC-V_CPU](https://github.com/TharunBabu-05/RISC-V_CPU) — 0 merged · 1 closed
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#1](https://github.com/TharunBabu-05/RISC-V_CPU/pull/1) | [WIP] Complete Phase 5 handoff for project setup (docs + project scaffolding) | 🔴 Closed | 2026-05-14 |
+
+</details>
+<!-- CONTRIBUTIONS_END -->
+
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="100%">
+</p>
 
 # 💻 Tech Stack:
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Zigbee](https://img.shields.io/badge/zigbee-%23EB0443.svg?style=for-the-badge&logo=zigbee&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="30" viewBox="0 0 1200 30" role="img" aria-label="Animated circuit divider">
+  <defs>
+    <linearGradient id="dline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="0.5" stop-color="#8b5cf6" stop-opacity="0.85"/>
+      <stop offset="0.7" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ddot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e0f2fe" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <line x1="30" y1="15" x2="1170" y2="15" stroke="url(#dline)" stroke-width="1.2"/>
+  <line x1="30" y1="15" x2="1170" y2="15" stroke="#7dd3fc" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="2 14">
+    <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="2.4s" repeatCount="indefinite"/>
+  </line>
+  <circle cx="600" cy="15" r="9" fill="url(#ddot)" opacity="0.55">
+    <animate attributeName="opacity" values="0.2;0.8;0.2" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="600" cy="15" r="3.6" fill="#0b1220" stroke="#a78bfa" stroke-width="1.5"/>
+  <circle cx="30" cy="15" r="2.4" fill="#67e8f9">
+    <animate attributeName="cx" values="30;1170" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1170" cy="15" r="2.4" fill="#c4b5fd">
+    <animate attributeName="cx" values="1170;30" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="7s" repeatCount="indefinite"/>
+  </circle>
+</svg>

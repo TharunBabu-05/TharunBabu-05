@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Tharun Babu - Embedded Systems, FPGA and Edge AI</title>
+  <desc id="heroDesc">Cinematic animated banner with a glowing processor chip, orbiting signal traces, a moving light sweep and a typewriter subtitle.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03060d"/>
+      <stop offset="0.52" stop-color="#071120"/>
+      <stop offset="1" stop-color="#0b0a1f"/>
+    </linearGradient>
+    <radialGradient id="auroraA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0f9ff"/>
+      <stop offset="0.38" stop-color="#7dd3fc"/>
+      <stop offset="0.72" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#f0f9ff"/>
+      <animate attributeName="x1" values="0;1;0" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;2;1" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="chipGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity="0.4"/>
+      <stop offset="0.5" stop-color="#0b1220" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.42"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.5" r="0.75">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.62"/>
+    </radialGradient>
+    <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#bae6fd" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="flare" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#a5f3fc" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#7dd3fc" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="420" rx="26"/></clipPath>
+    <clipPath id="typeClip"><rect x="66" y="204" width="430" height="42"><animate attributeName="width" values="0;430" dur="1.8s" begin="0s" fill="freeze"/></rect></clipPath>
+  </defs>
+  <style>
+    .tw { animation: tw 4s ease-in-out infinite; }
+    @keyframes tw { 0%, 100% { opacity: 0.12; } 50% { opacity: 0.9; } }
+    .blink { animation: blink 1s steps(1, end) infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .rise { animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0px); } }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+    .pin { animation: pin 2.4s ease-in-out infinite; }
+    @keyframes pin { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+    .sweep { animation: sweep 9s ease-in-out infinite; }
+    @keyframes sweep { 0%, 58% { transform: translateX(-260px); opacity: 0; } 66% { opacity: 0.5; } 100% { transform: translateX(1440px); opacity: 0; } }
+    .scan { animation: scan 7s linear infinite; }
+    @keyframes scan { 0% { transform: translateY(-30px); opacity: 0; } 10% { opacity: 0.55; } 90% { opacity: 0.55; } 100% { transform: translateY(450px); opacity: 0; } }
+    .dash { stroke-dasharray: 5 11; animation: dash 1.8s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -32; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <rect width="1200" height="420" fill="url(#grid)"/>
+    <circle cx="150" cy="60" r="300" fill="url(#auroraA)" opacity="0.55">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 40 20; 0 0" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1050" cy="360" r="340" fill="url(#auroraB)" opacity="0.6">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -50 -30; 0 0" dur="17s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="700" cy="140" r="220" fill="url(#auroraA)" opacity="0.18">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -30 25; 0 0" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <g fill="#d8f3ff">
+      <circle class="tw" cx="320" cy="40" r="1.1" style="animation-delay:-0.4s;animation-duration:3.6s"/>
+      <circle class="tw" cx="410" cy="90" r="0.9" style="animation-delay:-1.8s;animation-duration:4.4s"/>
+      <circle class="tw" cx="520" cy="32" r="1.4" style="animation-delay:-2.6s;animation-duration:3.9s"/>
+      <circle class="tw" cx="610" cy="74" r="0.8" style="animation-delay:-0.9s;animation-duration:5.1s"/>
+      <circle class="tw" cx="690" cy="120" r="1.2" style="animation-delay:-3.1s;animation-duration:4.2s"/>
+      <circle class="tw" cx="760" cy="48" r="1.5" style="animation-delay:-1.2s;animation-duration:3.4s"/>
+      <circle class="tw" cx="820" cy="96" r="0.9" style="animation-delay:-2.2s;animation-duration:4.8s"/>
+      <circle class="tw" cx="880" cy="36" r="1.1" style="animation-delay:-0.6s;animation-duration:3.7s"/>
+      <circle class="tw" cx="960" cy="70" r="0.8" style="animation-delay:-3.5s;animation-duration:5.4s"/>
+      <circle class="tw" cx="1010" cy="120" r="1.3" style="animation-delay:-1.5s;animation-duration:4.1s"/>
+      <circle class="tw" cx="1090" cy="50" r="1" style="animation-delay:-2.9s;animation-duration:3.5s"/>
+      <circle class="tw" cx="1140" cy="100" r="1.4" style="animation-delay:-0.2s;animation-duration:4.6s"/>
+      <circle class="tw" cx="1170" cy="180" r="0.9" style="animation-delay:-1.9s;animation-duration:5s"/>
+      <circle class="tw" cx="60" cy="120" r="1.1" style="animation-delay:-2.4s;animation-duration:4.3s"/>
+      <circle class="tw" cx="120" cy="34" r="0.8" style="animation-delay:-3.8s;animation-duration:3.8s"/>
+      <circle class="tw" cx="230" cy="52" r="1.3" style="animation-delay:-1.1s;animation-duration:4.9s"/>
+      <circle class="tw" cx="300" cy="130" r="0.9" style="animation-delay:-2.8s;animation-duration:3.3s"/>
+      <circle class="tw" cx="360" cy="70" r="1" style="animation-delay:-0.5s;animation-duration:4.5s"/>
+      <circle class="tw" cx="470" cy="60" r="1.2" style="animation-delay:-3.3s;animation-duration:3.9s"/>
+      <circle class="tw" cx="560" cy="110" r="0.8" style="animation-delay:-1.7s;animation-duration:5.2s"/>
+      <circle class="tw" cx="640" cy="38" r="1.1" style="animation-delay:-2.1s;animation-duration:4s"/>
+      <circle class="tw" cx="1100" cy="260" r="1.2" style="animation-delay:-0.8s;animation-duration:4.7s"/>
+      <circle class="tw" cx="1160" cy="320" r="0.9" style="animation-delay:-2.7s;animation-duration:3.6s"/>
+      <circle class="tw" cx="1040" cy="40" r="0.8" style="animation-delay:-3.6s;animation-duration:5.3s"/>
+      <circle class="tw" cx="980" cy="160" r="1.1" style="animation-delay:-1.4s;animation-duration:4.2s"/>
+      <circle class="tw" cx="150" cy="210" r="0.9" style="animation-delay:-2.5s;animation-duration:4.8s"/>
+      <circle class="tw" cx="90" cy="250" r="1" style="animation-delay:-0.3s;animation-duration:3.7s"/>
+      <circle class="tw" cx="250" cy="280" r="0.8" style="animation-delay:-3.2s;animation-duration:5s"/>
+    </g>
+    <rect x="40" y="145" width="760" height="2" fill="url(#flare)" opacity="0.5"/>
+    <rect x="160" y="137" width="520" height="18" fill="url(#flare)" opacity="0.14" filter="url(#soft)"/>
+    <rect class="scan" x="0" y="0" width="1200" height="2" fill="url(#flare)" opacity="0"/>
+    <g class="rise" style="animation-delay:0.1s">
+      <rect x="70" y="62" width="310" height="30" rx="15" fill="#0b1a2e" stroke="#22d3ee" stroke-opacity="0.42"/>
+      <circle cx="88" cy="77" r="8" fill="#34d399" opacity="0.22" class="pulse"/>
+      <circle cx="88" cy="77" r="3.6" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="102" y="81" font-family="'Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="10.5" letter-spacing="1.5" fill="#9bd8f5">SYSTEM ONLINE  //  OPEN SOURCE</text>
+    </g>
+    <g class="rise" style="animation-delay:0.3s">
+      <text x="68" y="180" font-family="'Segoe UI','SF Pro Display','Helvetica Neue',Arial,sans-serif" font-size="78" font-weight="800" letter-spacing="1.5" fill="url(#titleGrad)" filter="url(#glow)">THARUN BABU</text>
+    </g>
+    <g clip-path="url(#typeClip)">
+      <text x="70" y="232" textLength="420" lengthAdjust="spacing" font-family="'Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="19.5" fill="#7dd3fc">&gt; Embedded Systems • FPGA • Edge AI</text>
+    </g>
+    <rect class="blink" x="498" y="211" width="9" height="25" rx="2" fill="#7dd3fc"/>
+    <g class="rise" style="animation-delay:1.35s">
+      <text x="70" y="274" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#c7d5e8">Firmware that meets silicon. Hardware that meets intelligence.</text>
+    </g>
+    <g class="rise" style="animation-delay:1.6s">
+      <rect x="70" y="304" width="130" height="30" rx="15" fill="#071426" fill-opacity="0.8" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="135" y="323" text-anchor="middle" font-family="'Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="10.5" letter-spacing="1.1" fill="#9ed8f5">ESP32 / STM32</text>
+    </g>
+    <g class="rise" style="animation-delay:1.75s">
+      <rect x="210" y="304" width="108" height="30" rx="15" fill="#071426" fill-opacity="0.8" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="264" y="323" text-anchor="middle" font-family="'Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="10.5" letter-spacing="1.1" fill="#9ed8f5">FPGA / RTL</text>
+    </g>
+    <g class="rise" style="animation-delay:1.9s">
+      <rect x="328" y="304" width="86" height="30" rx="15" fill="#071426" fill-opacity="0.8" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="371" y="323" text-anchor="middle" font-family="'Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="10.5" letter-spacing="1.1" fill="#9ed8f5">EDGE AI</text>
+    </g>
+    <g class="rise" style="animation-delay:2.05s">
+      <rect x="424" y="304" width="116" height="30" rx="15" fill="#071426" fill-opacity="0.8" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="482" y="323" text-anchor="middle" font-family="'Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="10.5" letter-spacing="1.1" fill="#9ed8f5">OPEN SOURCE</text>
+    </g>
+    <line x1="0" y1="356" x2="1200" y2="356" stroke="#38bdf8" stroke-opacity="0.12" stroke-width="1"/>
+    <rect x="0" y="354.5" width="160" height="2" fill="url(#flare)" opacity="0.75">
+      <animate attributeName="x" values="-160;1200" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <g class="rise" style="animation-delay:2.2s">
+      <text x="70" y="392" font-family="'Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="10" letter-spacing="2.2" fill="#6f819b">SCROLL TO EXPLORE</text>
+      <g transform="translate(224,382)">
+        <path d="M 0 0 L 5 5 L 10 0" fill="none" stroke="#7dd3fc" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <animateTransform attributeName="transform" type="translate" values="0 0; 0 4; 0 0" dur="1.8s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    </g>
+    <g>
+      <circle cx="925" cy="205" r="164" fill="none" stroke="#38bdf8" stroke-opacity="0.1" stroke-width="1"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 925 205" to="360 925 205" dur="48s" repeatCount="indefinite"/>
+        <circle cx="925" cy="205" r="132" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="2 10"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360 925 205" to="0 925 205" dur="34s" repeatCount="indefinite"/>
+        <circle cx="925" cy="205" r="104" fill="none" stroke="#a78bfa" stroke-opacity="0.26" stroke-width="1.2" stroke-dasharray="34 16 4 16"/>
+      </g>
+      <circle cx="925" cy="205" r="96" fill="url(#coreGlow)" opacity="0.5">
+        <animate attributeName="opacity" values="0.32;0.68;0.32" dur="4.2s" repeatCount="indefinite"/>
+      </circle>
+      <g fill="none" stroke="#38bdf8" stroke-opacity="0.34" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+        <path class="dash" d="M 1010 183 H 1052 L 1070 165 H 1148"/>
+        <path class="dash" d="M 1010 249 H 1040 L 1056 265 H 1136"/>
+        <path class="dash" d="M 840 161 H 806 L 790 145 H 742"/>
+        <path class="dash" d="M 840 249 H 804 L 788 265 H 730"/>
+        <path class="dash" d="M 949 120 V 96 H 1030 L 1046 80 H 1130"/>
+      </g>
+      <g fill="#67e8f9">
+        <circle class="pulse" cx="1148" cy="165" r="2.6" style="animation-delay:-0.2s"/>
+        <circle class="pulse" cx="1136" cy="265" r="2.6" style="animation-delay:-1.1s"/>
+        <circle class="pulse" cx="742" cy="145" r="2.6" style="animation-delay:-0.6s"/>
+        <circle class="pulse" cx="730" cy="265" r="2.6" style="animation-delay:-1.6s"/>
+        <circle class="pulse" cx="1130" cy="80" r="2.6" style="animation-delay:-0.9s"/>
+      </g>
+      <g stroke-width="2" stroke-linecap="round">
+        <line class="pin" x1="863" y1="161" x2="840" y2="161" stroke="#38bdf8" style="animation-delay:-0.1s"/>
+        <line class="pin" x1="863" y1="183" x2="840" y2="183" stroke="#38bdf8" style="animation-delay:-0.4s"/>
+        <line class="pin" x1="863" y1="205" x2="840" y2="205" stroke="#a78bfa" style="animation-delay:-0.7s"/>
+        <line class="pin" x1="863" y1="227" x2="840" y2="227" stroke="#38bdf8" style="animation-delay:-1s"/>
+        <line class="pin" x1="863" y1="249" x2="840" y2="249" stroke="#38bdf8" style="animation-delay:-1.3s"/>
+        <line class="pin" x1="987" y1="161" x2="1010" y2="161" stroke="#38bdf8" style="animation-delay:-0.25s"/>
+        <line class="pin" x1="987" y1="183" x2="1010" y2="183" stroke="#a78bfa" style="animation-delay:-0.55s"/>
+        <line class="pin" x1="987" y1="205" x2="1010" y2="205" stroke="#38bdf8" style="animation-delay:-0.85s"/>
+        <line class="pin" x1="987" y1="227" x2="1010" y2="227" stroke="#38bdf8" style="animation-delay:-1.15s"/>
+        <line class="pin" x1="987" y1="249" x2="1010" y2="249" stroke="#38bdf8" style="animation-delay:-1.45s"/>
+        <line class="pin" x1="877" y1="143" x2="877" y2="120" stroke="#38bdf8" style="animation-delay:-0.35s"/>
+        <line class="pin" x1="901" y1="143" x2="901" y2="120" stroke="#38bdf8" style="animation-delay:-0.65s"/>
+        <line class="pin" x1="925" y1="143" x2="925" y2="120" stroke="#a78bfa" style="animation-delay:-0.95s"/>
+        <line class="pin" x1="949" y1="143" x2="949" y2="120" stroke="#38bdf8" style="animation-delay:-1.25s"/>
+        <line class="pin" x1="973" y1="143" x2="973" y2="120" stroke="#38bdf8" style="animation-delay:-1.55s"/>
+        <line class="pin" x1="877" y1="267" x2="877" y2="290" stroke="#38bdf8" style="animation-delay:-0.5s"/>
+        <line class="pin" x1="901" y1="267" x2="901" y2="290" stroke="#38bdf8" style="animation-delay:-0.8s"/>
+        <line class="pin" x1="925" y1="267" x2="925" y2="290" stroke="#a78bfa" style="animation-delay:-1.1s"/>
+        <line class="pin" x1="949" y1="267" x2="949" y2="290" stroke="#38bdf8" style="animation-delay:-1.4s"/>
+        <line class="pin" x1="973" y1="267" x2="973" y2="290" stroke="#38bdf8" style="animation-delay:-1.7s"/>
+      </g>
+      <rect x="863" y="143" width="124" height="124" rx="22" fill="url(#chipGrad)" stroke="#38bdf8" stroke-opacity="0.78" stroke-width="1.6" filter="url(#glow)"/>
+      <rect x="882" y="162" width="86" height="86" rx="14" fill="#060c17" fill-opacity="0.9" stroke="#67e8f9" stroke-opacity="0.38"/>
+      <text x="925" y="215" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="44" font-weight="800" letter-spacing="2" fill="#e0f2fe" filter="url(#glow)">TB</text>
+      <text x="925" y="235" text-anchor="middle" font-family="'Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="8.5" letter-spacing="1.6" fill="#7dd3fc">SOC // 05</text>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 925 205" to="360 925 205" dur="10s" repeatCount="indefinite"/>
+        <circle cx="925" cy="73" r="9" fill="#67e8f9" opacity="0.22"/>
+        <circle cx="925" cy="73" r="4.2" fill="#67e8f9" filter="url(#glow)"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360 925 205" to="0 925 205" dur="15s" repeatCount="indefinite"/>
+        <circle cx="925" cy="101" r="3" fill="#c4b5fd" filter="url(#glow)"/>
+      </g>
+    </g>
+    <g class="sweep" opacity="0">
+      <rect x="0" y="-40" width="150" height="500" fill="url(#sweepGrad)" transform="skewX(-18)"/>
+    </g>
+    <rect width="1200" height="420" fill="url(#vignette)" pointer-events="none"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="25.5" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5"/>
+    <path d="M 26 1 H 1174" stroke="#bae6fd" stroke-opacity="0.35" stroke-width="1"/>
+  </g>
+</svg>

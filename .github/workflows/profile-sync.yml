@@ -1,0 +1,47 @@
+name: Sync profile contribution telemetry
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/update_profile.py"
+      - ".github/workflows/profile-sync.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh contribution telemetry
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONIOENCODING: utf-8
+        run: python scripts/update_profile.py
+
+      - name: Commit and push changes
+        run: |
+          if git diff --quiet -- Readme.md assets/contributions.svg; then
+            echo "Telemetry already up to date."
+            exit 0
+          fi
+          git config user.name "TharunBabu-05"
+          git config user.email "tharunbabu04@gmail.com"
+          git add Readme.md assets/contributions.svg
+          git commit -m "chore: sync contribution telemetry"
+          git push
