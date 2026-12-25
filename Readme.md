@@ -27,18 +27,19 @@
 <!-- CONTRIBUTIONS_START -->
 <p align="center">
   <a href="https://github.com/TharunBabu-05?tab=pull-requests">
-    <img src="assets/contributions.svg?v=202612241133" alt="Live contribution telemetry: all authored pull requests" width="100%">
+    <img src="assets/contributions.svg?v=202612251135" alt="Live contribution telemetry: all authored pull requests" width="100%">
   </a>
 </p>
 
-**54 authored pull requests** across **11 repositories** — **23 merged** · **29 open** · **2 closed unmerged**.
+**58 authored pull requests** across **12 repositories** — **24 merged** · **32 open** · **2 closed unmerged**.
 
 | Repository | Merged | Open | Closed | Total |
 | :--- | ---: | ---: | ---: | ---: |
 | [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) | 19 | 0 | 0 | **19** |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | 0 | 14 | 1 | **15** |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | 1 | 13 | 1 | **15** |
 | [arduino/arduino-ide](https://github.com/arduino/arduino-ide) | 0 | 8 | 0 | **8** |
-| [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype) | 0 | 3 | 0 | **3** |
+| [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype) | 0 | 4 | 0 | **4** |
+| [llvm/llvm-project](https://github.com/llvm/llvm-project) | 0 | 3 | 0 | **3** |
 | [tinydesk-project/tinydesk](https://github.com/tinydesk-project/tinydesk) | 2 | 0 | 0 | **2** |
 | [rizinorg/rizin](https://github.com/rizinorg/rizin) | 0 | 2 | 0 | **2** |
 | [SiliconLabsSoftware/community-creations](https://github.com/SiliconLabsSoftware/community-creations) | 1 | 0 | 0 | **1** |
@@ -46,12 +47,12 @@
 | [priyadarshinir2228/Kernel-Optimisation-for-Encoder](https://github.com/priyadarshinir2228/Kernel-Optimisation-for-Encoder) | 0 | 1 | 0 | **1** |
 | [rizinorg/rizin-testbins](https://github.com/rizinorg/rizin-testbins) | 0 | 1 | 0 | **1** |
 | [TharunBabu-05/RISC-V_CPU](https://github.com/TharunBabu-05/RISC-V_CPU) | 0 | 0 | 1 | **1** |
-| **Total** | **23** | **29** | **2** | **54** |
+| **Total** | **24** | **32** | **2** | **58** |
 
-<sub>Auto-synced from the GitHub API on 2026-12-24 11:33 UTC by <a href="scripts/update_profile.py">scripts/update_profile.py</a>. Includes merged, open (pending review), and closed pull requests.</sub>
+<sub>Auto-synced from the GitHub API on 2026-12-25 11:35 UTC by <a href="scripts/update_profile.py">scripts/update_profile.py</a>. Includes merged, open (pending review), and closed pull requests.</sub>
 
 <details>
-<summary><b>Browse all 54 authored pull requests (merged · open · closed)</b></summary>
+<summary><b>Browse all 58 authored pull requests (merged · open · closed)</b></summary>
 
 #### [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) — 19 merged
 
@@ -77,7 +78,7 @@
 | [#13018](https://github.com/espressif/arduino-esp32/pull/13018) | fix(network): report accepted bytes in NetworkUDP buffer writes | 🟢 Merged | 2026-10-24 |
 | [#12968](https://github.com/espressif/arduino-esp32/pull/12968) | fix(WebServer): qualify fs::FS in ETagFunction to fix build with othe… | 🟢 Merged | 2026-10-05 |
 
-#### [microsoft/vscode](https://github.com/microsoft/vscode) — 0 merged · 14 open · 1 closed
+#### [microsoft/vscode](https://github.com/microsoft/vscode) — 1 merged · 13 open · 1 closed
 
 | PR | Title | Status | Opened |
 | :--- | :--- | :--- | :--- |
@@ -91,10 +92,10 @@
 | [#352115](https://github.com/microsoft/vscode/pull/352115) | Make the integrated terminal tab toolbar customizable | 🟡 Open | 2026-12-05 |
 | [#352112](https://github.com/microsoft/vscode/pull/352112) | Allow custom CSS data to replace the built-in provider | 🟡 Open | 2026-12-05 |
 | [#352111](https://github.com/microsoft/vscode/pull/352111) | Show reference CodeLens for exported JavaScript and TypeScript object properties | 🟡 Open | 2026-12-05 |
-| [#352016](https://github.com/microsoft/vscode/pull/352016) | themes: dispose the theme registry extension point handler | 🟡 Open | 2026-12-04 |
 | [#352014](https://github.com/microsoft/vscode/pull/352014) | Refresh workbench CSS when contributed theme colors change | 🟡 Open | 2026-12-04 |
 | [#352013](https://github.com/microsoft/vscode/pull/352013) | Match the browser color scheme to the web workbench theme | 🟡 Open | 2026-12-04 |
 | [#352011](https://github.com/microsoft/vscode/pull/352011) | Preserve keyboard focus when multi-file diffs refresh | 🟡 Open | 2026-12-04 |
+| [#352016](https://github.com/microsoft/vscode/pull/352016) | themes: dispose the theme registry extension point handler | 🟢 Merged | 2026-12-04 |
 | [#352015](https://github.com/microsoft/vscode/pull/352015) | Select a stopped debug frame when only disassembly is available | 🔴 Closed | 2026-12-04 |
 
 #### [arduino/arduino-ide](https://github.com/arduino/arduino-ide) — 0 merged · 8 open
@@ -110,13 +111,22 @@
 | [#2981](https://github.com/arduino/arduino-ide/pull/2981) | Detect changes to the proxy port | 🟡 Open | 2026-11-16 |
 | [#2980](https://github.com/arduino/arduino-ide/pull/2980) | Preserve full compiler error column numbers | 🟡 Open | 2026-11-16 |
 
-#### [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype) — 0 merged · 3 open
+#### [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype) — 0 merged · 4 open
 
 | PR | Title | Status | Opened |
 | :--- | :--- | :--- | :--- |
+| [#8711](https://github.com/monkeytypegame/monkeytype/pull/8711) | fix(input): handle IME normalization and suspended timers (@TharunBabu-05) | 🟡 Open | 2026-12-25 |
 | [#8434](https://github.com/monkeytypegame/monkeytype/pull/8434) | fix(custom themes): show errors when editing or deleting fails (@TharunBabu-05) | 🟡 Open | 2026-09-29 |
 | [#8432](https://github.com/monkeytypegame/monkeytype/pull/8432) | impr(a11y): add accessible names to icon-only buttons (@TharunBabu-05) | 🟡 Open | 2026-09-29 |
 | [#8431](https://github.com/monkeytypegame/monkeytype/pull/8431) | fix(opposite-shift): shift stuck when both shifts are held (@TharunBabu-05) | 🟡 Open | 2026-09-29 |
+
+#### [llvm/llvm-project](https://github.com/llvm/llvm-project) — 0 merged · 3 open
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#256199](https://github.com/llvm/llvm-project/pull/256199) | [clang-format] Fix InsertBraces with configured function-like macros | 🟡 Open | 2026-12-25 |
+| [#256198](https://github.com/llvm/llvm-project/pull/256198) | [clang-format] Keep qualifiers before constructor and destructor names | 🟡 Open | 2026-12-25 |
+| [#256197](https://github.com/llvm/llvm-project/pull/256197) | [clang-format] Do not break function pointer declarator parameters | 🟡 Open | 2026-12-25 |
 
 #### [tinydesk-project/tinydesk](https://github.com/tinydesk-project/tinydesk) — 2 merged
 
