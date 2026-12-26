@@ -27,32 +27,33 @@
 <!-- CONTRIBUTIONS_START -->
 <p align="center">
   <a href="https://github.com/TharunBabu-05?tab=pull-requests">
-    <img src="assets/contributions.svg?v=202612251135" alt="Live contribution telemetry: all authored pull requests" width="100%">
+    <img src="assets/contributions.svg?v=202612261100" alt="Live contribution telemetry: all authored pull requests" width="100%">
   </a>
 </p>
 
-**58 authored pull requests** across **12 repositories** — **24 merged** · **32 open** · **2 closed unmerged**.
+**60 authored pull requests** across **13 repositories** — **25 merged** · **32 open** · **3 closed unmerged**.
 
 | Repository | Merged | Open | Closed | Total |
 | :--- | ---: | ---: | ---: | ---: |
 | [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) | 19 | 0 | 0 | **19** |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | 1 | 13 | 1 | **15** |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | 1 | 12 | 2 | **15** |
 | [arduino/arduino-ide](https://github.com/arduino/arduino-ide) | 0 | 8 | 0 | **8** |
 | [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype) | 0 | 4 | 0 | **4** |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | 0 | 3 | 0 | **3** |
 | [tinydesk-project/tinydesk](https://github.com/tinydesk-project/tinydesk) | 2 | 0 | 0 | **2** |
+| [adafruit/circuitpython](https://github.com/adafruit/circuitpython) | 1 | 1 | 0 | **2** |
 | [rizinorg/rizin](https://github.com/rizinorg/rizin) | 0 | 2 | 0 | **2** |
 | [SiliconLabsSoftware/community-creations](https://github.com/SiliconLabsSoftware/community-creations) | 1 | 0 | 0 | **1** |
 | [TharunBabu-05/moon_walker](https://github.com/TharunBabu-05/moon_walker) | 1 | 0 | 0 | **1** |
 | [priyadarshinir2228/Kernel-Optimisation-for-Encoder](https://github.com/priyadarshinir2228/Kernel-Optimisation-for-Encoder) | 0 | 1 | 0 | **1** |
 | [rizinorg/rizin-testbins](https://github.com/rizinorg/rizin-testbins) | 0 | 1 | 0 | **1** |
 | [TharunBabu-05/RISC-V_CPU](https://github.com/TharunBabu-05/RISC-V_CPU) | 0 | 0 | 1 | **1** |
-| **Total** | **24** | **32** | **2** | **58** |
+| **Total** | **25** | **32** | **3** | **60** |
 
-<sub>Auto-synced from the GitHub API on 2026-12-25 11:35 UTC by <a href="scripts/update_profile.py">scripts/update_profile.py</a>. Includes merged, open (pending review), and closed pull requests.</sub>
+<sub>Auto-synced from the GitHub API on 2026-12-26 11:00 UTC by <a href="scripts/update_profile.py">scripts/update_profile.py</a>. Includes merged, open (pending review), and closed pull requests.</sub>
 
 <details>
-<summary><b>Browse all 58 authored pull requests (merged · open · closed)</b></summary>
+<summary><b>Browse all 60 authored pull requests (merged · open · closed)</b></summary>
 
 #### [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) — 19 merged
 
@@ -78,14 +79,13 @@
 | [#13018](https://github.com/espressif/arduino-esp32/pull/13018) | fix(network): report accepted bytes in NetworkUDP buffer writes | 🟢 Merged | 2026-10-24 |
 | [#12968](https://github.com/espressif/arduino-esp32/pull/12968) | fix(WebServer): qualify fs::FS in ETagFunction to fix build with othe… | 🟢 Merged | 2026-10-05 |
 
-#### [microsoft/vscode](https://github.com/microsoft/vscode) — 1 merged · 13 open · 1 closed
+#### [microsoft/vscode](https://github.com/microsoft/vscode) — 1 merged · 12 open · 2 closed
 
 | PR | Title | Status | Opened |
 | :--- | :--- | :--- | :--- |
 | [#354741](https://github.com/microsoft/vscode/pull/354741) | fix: keep chat setup changes profile scoped | 🟡 Open | 2026-12-24 |
 | [#354740](https://github.com/microsoft/vscode/pull/354740) | fix: keep global AI disable action profile scoped | 🟡 Open | 2026-12-24 |
 | [#354739](https://github.com/microsoft/vscode/pull/354739) | fix: preserve AI setting scope during chat migration | 🟡 Open | 2026-12-24 |
-| [#354542](https://github.com/microsoft/vscode/pull/354542) | Clarify TabInputWebview view type documentation | 🟡 Open | 2026-12-22 |
 | [#354539](https://github.com/microsoft/vscode/pull/354539) | Fix Markdown preview handling of bare title elements | 🟡 Open | 2026-12-22 |
 | [#352118](https://github.com/microsoft/vscode/pull/352118) | Add on-demand Markdown workspace link validation | 🟡 Open | 2026-12-05 |
 | [#352116](https://github.com/microsoft/vscode/pull/352116) | Add a Markdown heading link picker | 🟡 Open | 2026-12-05 |
@@ -96,6 +96,7 @@
 | [#352013](https://github.com/microsoft/vscode/pull/352013) | Match the browser color scheme to the web workbench theme | 🟡 Open | 2026-12-04 |
 | [#352011](https://github.com/microsoft/vscode/pull/352011) | Preserve keyboard focus when multi-file diffs refresh | 🟡 Open | 2026-12-04 |
 | [#352016](https://github.com/microsoft/vscode/pull/352016) | themes: dispose the theme registry extension point handler | 🟢 Merged | 2026-12-04 |
+| [#354542](https://github.com/microsoft/vscode/pull/354542) | Clarify TabInputWebview view type documentation | 🔴 Closed | 2026-12-22 |
 | [#352015](https://github.com/microsoft/vscode/pull/352015) | Select a stopped debug frame when only disassembly is available | 🔴 Closed | 2026-12-04 |
 
 #### [arduino/arduino-ide](https://github.com/arduino/arduino-ide) — 0 merged · 8 open
@@ -134,6 +135,13 @@
 | :--- | :--- | :--- | :--- |
 | [#2](https://github.com/tinydesk-project/tinydesk/pull/2) | Test the widgets and the Editor's undo and redo | 🟢 Merged | 2026-10-03 |
 | [#1](https://github.com/tinydesk-project/tinydesk/pull/1) | mqtt status: name the TLS handshake state | 🟢 Merged | 2026-10-03 |
+
+#### [adafruit/circuitpython](https://github.com/adafruit/circuitpython) — 1 merged · 1 open
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#12169](https://github.com/adafruit/circuitpython/pull/12169) | alarm: Document PinAlarm port-specific limits | 🟡 Open | 2026-12-25 |
+| [#12168](https://github.com/adafruit/circuitpython/pull/12168) | docs: Explain serial REPL access from WSL2 | 🟢 Merged | 2026-12-25 |
 
 #### [rizinorg/rizin](https://github.com/rizinorg/rizin) — 0 merged · 2 open
 
