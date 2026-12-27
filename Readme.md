@@ -27,11 +27,11 @@
 <!-- CONTRIBUTIONS_START -->
 <p align="center">
   <a href="https://github.com/TharunBabu-05?tab=pull-requests">
-    <img src="assets/contributions.svg?v=202612261100" alt="Live contribution telemetry: all authored pull requests" width="100%">
+    <img src="assets/contributions.svg?v=202612271112" alt="Live contribution telemetry: all authored pull requests" width="100%">
   </a>
 </p>
 
-**60 authored pull requests** across **13 repositories** — **25 merged** · **32 open** · **3 closed unmerged**.
+**72 authored pull requests** across **19 repositories** — **25 merged** · **44 open** · **3 closed unmerged**.
 
 | Repository | Merged | Open | Closed | Total |
 | :--- | ---: | ---: | ---: | ---: |
@@ -42,18 +42,24 @@
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | 0 | 3 | 0 | **3** |
 | [tinydesk-project/tinydesk](https://github.com/tinydesk-project/tinydesk) | 2 | 0 | 0 | **2** |
 | [adafruit/circuitpython](https://github.com/adafruit/circuitpython) | 1 | 1 | 0 | **2** |
+| [espressif/openocd-esp32](https://github.com/espressif/openocd-esp32) | 0 | 2 | 0 | **2** |
+| [micropython/micropython](https://github.com/micropython/micropython) | 0 | 2 | 0 | **2** |
+| [openwrt/openwrt](https://github.com/openwrt/openwrt) | 0 | 2 | 0 | **2** |
+| [platformio/platformio-core](https://github.com/platformio/platformio-core) | 0 | 2 | 0 | **2** |
+| [raspberrypi/linux](https://github.com/raspberrypi/linux) | 0 | 2 | 0 | **2** |
 | [rizinorg/rizin](https://github.com/rizinorg/rizin) | 0 | 2 | 0 | **2** |
+| [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) | 0 | 2 | 0 | **2** |
 | [SiliconLabsSoftware/community-creations](https://github.com/SiliconLabsSoftware/community-creations) | 1 | 0 | 0 | **1** |
 | [TharunBabu-05/moon_walker](https://github.com/TharunBabu-05/moon_walker) | 1 | 0 | 0 | **1** |
 | [priyadarshinir2228/Kernel-Optimisation-for-Encoder](https://github.com/priyadarshinir2228/Kernel-Optimisation-for-Encoder) | 0 | 1 | 0 | **1** |
 | [rizinorg/rizin-testbins](https://github.com/rizinorg/rizin-testbins) | 0 | 1 | 0 | **1** |
 | [TharunBabu-05/RISC-V_CPU](https://github.com/TharunBabu-05/RISC-V_CPU) | 0 | 0 | 1 | **1** |
-| **Total** | **25** | **32** | **3** | **60** |
+| **Total** | **25** | **44** | **3** | **72** |
 
-<sub>Auto-synced from the GitHub API on 2026-12-26 11:00 UTC by <a href="scripts/update_profile.py">scripts/update_profile.py</a>. Includes merged, open (pending review), and closed pull requests.</sub>
+<sub>Auto-synced from the GitHub API on 2026-12-27 11:12 UTC by <a href="scripts/update_profile.py">scripts/update_profile.py</a>. Includes merged, open (pending review), and closed pull requests.</sub>
 
 <details>
-<summary><b>Browse all 60 authored pull requests (merged · open · closed)</b></summary>
+<summary><b>Browse all 72 authored pull requests (merged · open · closed)</b></summary>
 
 #### [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) — 19 merged
 
@@ -143,12 +149,54 @@
 | [#12169](https://github.com/adafruit/circuitpython/pull/12169) | alarm: Document PinAlarm port-specific limits | 🟡 Open | 2026-12-25 |
 | [#12168](https://github.com/adafruit/circuitpython/pull/12168) | docs: Explain serial REPL access from WSL2 | 🟢 Merged | 2026-12-25 |
 
+#### [espressif/openocd-esp32](https://github.com/espressif/openocd-esp32) — 0 merged · 2 open
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#408](https://github.com/espressif/openocd-esp32/pull/408) | tcl/interface: default ESP USB adapter speed to 20 MHz (OCD-1449) | 🟡 Open | 2026-12-26 |
+| [#407](https://github.com/espressif/openocd-esp32/pull/407) | espressif.md: document FreeRTOS thread awareness (OCD-1450) | 🟡 Open | 2026-12-26 |
+
+#### [micropython/micropython](https://github.com/micropython/micropython) — 0 merged · 2 open
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#20216](https://github.com/micropython/micropython/pull/20216) | top: Run codespell only in pre-commit stage. | 🟡 Open | 2026-12-26 |
+| [#20215](https://github.com/micropython/micropython/pull/20215) | py/objnamedtuple: Print JSON as a tuple. | 🟡 Open | 2026-12-26 |
+
+#### [openwrt/openwrt](https://github.com/openwrt/openwrt) — 0 merged · 2 open
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#27953](https://github.com/openwrt/openwrt/pull/27953) | ipq40xx: mikrotik: Add model number to wAP ac | 🟡 Open | 2026-12-26 |
+| [#27952](https://github.com/openwrt/openwrt/pull/27952) | base-files: isolate sysupgrade configuration backups | 🟡 Open | 2026-12-26 |
+
+#### [platformio/platformio-core](https://github.com/platformio/platformio-core) — 0 merged · 2 open
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#5630](https://github.com/platformio/platformio-core/pull/5630) | builder: include test sources in compilation database | 🟡 Open | 2026-12-26 |
+| [#5629](https://github.com/platformio/platformio-core/pull/5629) | builder/piolib: Scan conditional includes in compiler paths | 🟡 Open | 2026-12-26 |
+
+#### [raspberrypi/linux](https://github.com/raspberrypi/linux) — 0 merged · 2 open
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#7906](https://github.com/raspberrypi/linux/pull/7906) | arm64: configs: Enable Terminus HiDPI font | 🟡 Open | 2026-12-26 |
+| [#7905](https://github.com/raspberrypi/linux/pull/7905) | arm64: configs: Enable Landlock on Pi 4 and Pi 5 | 🟡 Open | 2026-12-26 |
+
 #### [rizinorg/rizin](https://github.com/rizinorg/rizin) — 0 merged · 2 open
 
 | PR | Title | Status | Opened |
 | :--- | :--- | :--- | :--- |
 | [#6841](https://github.com/rizinorg/rizin/pull/6841) | elf: fix `R_386_PC8` relocation patching on x86-32 | 🟡 Open | 2026-10-05 |
 | [#6840](https://github.com/rizinorg/rizin/pull/6840) | Skip a missing sflib.h in `rz-gg` with a warning | 🟡 Open | 2026-10-04 |
+
+#### [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) — 0 merged · 2 open
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#130979](https://github.com/zephyrproject-rtos/zephyr/pull/130979) | drivers: w1: serial: keep speed state when UART configure fails | 🟡 Open | 2026-12-27 |
+| [#130978](https://github.com/zephyrproject-rtos/zephyr/pull/130978) | shell: log_backend: Report dropped overwritten log messages | 🟡 Open | 2026-12-27 |
 
 #### [SiliconLabsSoftware/community-creations](https://github.com/SiliconLabsSoftware/community-creations) — 1 merged
 
