@@ -27,11 +27,11 @@
 <!-- CONTRIBUTIONS_START -->
 <p align="center">
   <a href="https://github.com/TharunBabu-05?tab=pull-requests">
-    <img src="assets/contributions.svg?v=202612271112" alt="Live contribution telemetry: all authored pull requests" width="100%">
+    <img src="assets/contributions.svg?v=202612281314" alt="Live contribution telemetry: all authored pull requests" width="100%">
   </a>
 </p>
 
-**72 authored pull requests** across **19 repositories** — **25 merged** · **44 open** · **3 closed unmerged**.
+**72 authored pull requests** across **19 repositories** — **26 merged** · **43 open** · **3 closed unmerged**.
 
 | Repository | Merged | Open | Closed | Total |
 | :--- | ---: | ---: | ---: | ---: |
@@ -40,8 +40,8 @@
 | [arduino/arduino-ide](https://github.com/arduino/arduino-ide) | 0 | 8 | 0 | **8** |
 | [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype) | 0 | 4 | 0 | **4** |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | 0 | 3 | 0 | **3** |
+| [adafruit/circuitpython](https://github.com/adafruit/circuitpython) | 2 | 0 | 0 | **2** |
 | [tinydesk-project/tinydesk](https://github.com/tinydesk-project/tinydesk) | 2 | 0 | 0 | **2** |
-| [adafruit/circuitpython](https://github.com/adafruit/circuitpython) | 1 | 1 | 0 | **2** |
 | [espressif/openocd-esp32](https://github.com/espressif/openocd-esp32) | 0 | 2 | 0 | **2** |
 | [micropython/micropython](https://github.com/micropython/micropython) | 0 | 2 | 0 | **2** |
 | [openwrt/openwrt](https://github.com/openwrt/openwrt) | 0 | 2 | 0 | **2** |
@@ -54,9 +54,9 @@
 | [priyadarshinir2228/Kernel-Optimisation-for-Encoder](https://github.com/priyadarshinir2228/Kernel-Optimisation-for-Encoder) | 0 | 1 | 0 | **1** |
 | [rizinorg/rizin-testbins](https://github.com/rizinorg/rizin-testbins) | 0 | 1 | 0 | **1** |
 | [TharunBabu-05/RISC-V_CPU](https://github.com/TharunBabu-05/RISC-V_CPU) | 0 | 0 | 1 | **1** |
-| **Total** | **25** | **44** | **3** | **72** |
+| **Total** | **26** | **43** | **3** | **72** |
 
-<sub>Auto-synced from the GitHub API on 2026-12-27 11:12 UTC by <a href="scripts/update_profile.py">scripts/update_profile.py</a>. Includes merged, open (pending review), and closed pull requests.</sub>
+<sub>Auto-synced from the GitHub API on 2026-12-28 13:14 UTC by <a href="scripts/update_profile.py">scripts/update_profile.py</a>. Includes merged, open (pending review), and closed pull requests.</sub>
 
 <details>
 <summary><b>Browse all 72 authored pull requests (merged · open · closed)</b></summary>
@@ -135,19 +135,19 @@
 | [#256198](https://github.com/llvm/llvm-project/pull/256198) | [clang-format] Keep qualifiers before constructor and destructor names | 🟡 Open | 2026-12-25 |
 | [#256197](https://github.com/llvm/llvm-project/pull/256197) | [clang-format] Do not break function pointer declarator parameters | 🟡 Open | 2026-12-25 |
 
+#### [adafruit/circuitpython](https://github.com/adafruit/circuitpython) — 2 merged
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#12169](https://github.com/adafruit/circuitpython/pull/12169) | alarm: Document PinAlarm port-specific limits | 🟢 Merged | 2026-12-25 |
+| [#12168](https://github.com/adafruit/circuitpython/pull/12168) | docs: Explain serial REPL access from WSL2 | 🟢 Merged | 2026-12-25 |
+
 #### [tinydesk-project/tinydesk](https://github.com/tinydesk-project/tinydesk) — 2 merged
 
 | PR | Title | Status | Opened |
 | :--- | :--- | :--- | :--- |
 | [#2](https://github.com/tinydesk-project/tinydesk/pull/2) | Test the widgets and the Editor's undo and redo | 🟢 Merged | 2026-10-03 |
 | [#1](https://github.com/tinydesk-project/tinydesk/pull/1) | mqtt status: name the TLS handshake state | 🟢 Merged | 2026-10-03 |
-
-#### [adafruit/circuitpython](https://github.com/adafruit/circuitpython) — 1 merged · 1 open
-
-| PR | Title | Status | Opened |
-| :--- | :--- | :--- | :--- |
-| [#12169](https://github.com/adafruit/circuitpython/pull/12169) | alarm: Document PinAlarm port-specific limits | 🟡 Open | 2026-12-25 |
-| [#12168](https://github.com/adafruit/circuitpython/pull/12168) | docs: Explain serial REPL access from WSL2 | 🟢 Merged | 2026-12-25 |
 
 #### [espressif/openocd-esp32](https://github.com/espressif/openocd-esp32) — 0 merged · 2 open
 
