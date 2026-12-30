@@ -27,23 +27,23 @@
 <!-- CONTRIBUTIONS_START -->
 <p align="center">
   <a href="https://github.com/TharunBabu-05?tab=pull-requests">
-    <img src="assets/contributions.svg?v=202612291238" alt="Live contribution telemetry: all authored pull requests" width="100%">
+    <img src="assets/contributions.svg?v=202612301156" alt="Live contribution telemetry: all authored pull requests" width="100%">
   </a>
 </p>
 
-**73 authored pull requests** across **19 repositories** — **26 merged** · **44 open** · **3 closed unmerged**.
+**76 authored pull requests** across **19 repositories** — **26 merged** · **46 open** · **4 closed unmerged**.
 
 | Repository | Merged | Open | Closed | Total |
 | :--- | ---: | ---: | ---: | ---: |
 | [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) | 19 | 0 | 0 | **19** |
 | [microsoft/vscode](https://github.com/microsoft/vscode) | 1 | 12 | 2 | **15** |
 | [arduino/arduino-ide](https://github.com/arduino/arduino-ide) | 0 | 8 | 0 | **8** |
+| [adafruit/circuitpython](https://github.com/adafruit/circuitpython) | 2 | 1 | 1 | **4** |
+| [micropython/micropython](https://github.com/micropython/micropython) | 0 | 4 | 0 | **4** |
 | [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype) | 0 | 4 | 0 | **4** |
-| [adafruit/circuitpython](https://github.com/adafruit/circuitpython) | 2 | 1 | 0 | **3** |
 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | 0 | 3 | 0 | **3** |
 | [tinydesk-project/tinydesk](https://github.com/tinydesk-project/tinydesk) | 2 | 0 | 0 | **2** |
 | [espressif/openocd-esp32](https://github.com/espressif/openocd-esp32) | 0 | 2 | 0 | **2** |
-| [micropython/micropython](https://github.com/micropython/micropython) | 0 | 2 | 0 | **2** |
 | [openwrt/openwrt](https://github.com/openwrt/openwrt) | 0 | 2 | 0 | **2** |
 | [platformio/platformio-core](https://github.com/platformio/platformio-core) | 0 | 2 | 0 | **2** |
 | [raspberrypi/linux](https://github.com/raspberrypi/linux) | 0 | 2 | 0 | **2** |
@@ -54,12 +54,12 @@
 | [priyadarshinir2228/Kernel-Optimisation-for-Encoder](https://github.com/priyadarshinir2228/Kernel-Optimisation-for-Encoder) | 0 | 1 | 0 | **1** |
 | [rizinorg/rizin-testbins](https://github.com/rizinorg/rizin-testbins) | 0 | 1 | 0 | **1** |
 | [TharunBabu-05/RISC-V_CPU](https://github.com/TharunBabu-05/RISC-V_CPU) | 0 | 0 | 1 | **1** |
-| **Total** | **26** | **44** | **3** | **73** |
+| **Total** | **26** | **46** | **4** | **76** |
 
-<sub>Auto-synced from the GitHub API on 2026-12-29 12:38 UTC by <a href="scripts/update_profile.py">scripts/update_profile.py</a>. Includes merged, open (pending review), and closed pull requests.</sub>
+<sub>Auto-synced from the GitHub API on 2026-12-30 11:56 UTC by <a href="scripts/update_profile.py">scripts/update_profile.py</a>. Includes merged, open (pending review), and closed pull requests.</sub>
 
 <details>
-<summary><b>Browse all 73 authored pull requests (merged · open · closed)</b></summary>
+<summary><b>Browse all 76 authored pull requests (merged · open · closed)</b></summary>
 
 #### [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) — 19 merged
 
@@ -118,6 +118,24 @@
 | [#2981](https://github.com/arduino/arduino-ide/pull/2981) | Detect changes to the proxy port | 🟡 Open | 2026-11-16 |
 | [#2980](https://github.com/arduino/arduino-ide/pull/2980) | Preserve full compiler error column numbers | 🟡 Open | 2026-11-16 |
 
+#### [adafruit/circuitpython](https://github.com/adafruit/circuitpython) — 2 merged · 1 open · 1 closed
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#12187](https://github.com/adafruit/circuitpython/pull/12187) | tools/ci_set_matrix, uheap, build: Fix merge-branch CI, uheap build, and duplicate OBJs | 🟡 Open | 2026-12-29 |
+| [#12169](https://github.com/adafruit/circuitpython/pull/12169) | alarm: Document PinAlarm port-specific limits | 🟢 Merged | 2026-12-25 |
+| [#12168](https://github.com/adafruit/circuitpython/pull/12168) | docs: Explain serial REPL access from WSL2 | 🟢 Merged | 2026-12-25 |
+| [#12186](https://github.com/adafruit/circuitpython/pull/12186) | py/objstr, extmod/modjson: Fix bytes.count, format width, and JSON parsing | 🔴 Closed | 2026-12-29 |
+
+#### [micropython/micropython](https://github.com/micropython/micropython) — 0 merged · 4 open
+
+| PR | Title | Status | Opened |
+| :--- | :--- | :--- | :--- |
+| [#20233](https://github.com/micropython/micropython/pull/20233) | py/objstr: Count characters for width and precision in str.format(). | 🟡 Open | 2026-12-30 |
+| [#20232](https://github.com/micropython/micropython/pull/20232) | py/objstr: Allow int argument in bytes and bytearray count(). | 🟡 Open | 2026-12-30 |
+| [#20216](https://github.com/micropython/micropython/pull/20216) | top: Run codespell only in pre-commit stage. | 🟡 Open | 2026-12-26 |
+| [#20215](https://github.com/micropython/micropython/pull/20215) | py/objnamedtuple: Print JSON as a tuple. | 🟡 Open | 2026-12-26 |
+
 #### [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype) — 0 merged · 4 open
 
 | PR | Title | Status | Opened |
@@ -126,14 +144,6 @@
 | [#8434](https://github.com/monkeytypegame/monkeytype/pull/8434) | fix(custom themes): show errors when editing or deleting fails (@TharunBabu-05) | 🟡 Open | 2026-09-29 |
 | [#8432](https://github.com/monkeytypegame/monkeytype/pull/8432) | impr(a11y): add accessible names to icon-only buttons (@TharunBabu-05) | 🟡 Open | 2026-09-29 |
 | [#8431](https://github.com/monkeytypegame/monkeytype/pull/8431) | fix(opposite-shift): shift stuck when both shifts are held (@TharunBabu-05) | 🟡 Open | 2026-09-29 |
-
-#### [adafruit/circuitpython](https://github.com/adafruit/circuitpython) — 2 merged · 1 open
-
-| PR | Title | Status | Opened |
-| :--- | :--- | :--- | :--- |
-| [#12186](https://github.com/adafruit/circuitpython/pull/12186) | py/objstr, extmod/modjson: Fix bytes.count, format width, and JSON parsing | 🟡 Open | 2026-12-29 |
-| [#12169](https://github.com/adafruit/circuitpython/pull/12169) | alarm: Document PinAlarm port-specific limits | 🟢 Merged | 2026-12-25 |
-| [#12168](https://github.com/adafruit/circuitpython/pull/12168) | docs: Explain serial REPL access from WSL2 | 🟢 Merged | 2026-12-25 |
 
 #### [llvm/llvm-project](https://github.com/llvm/llvm-project) — 0 merged · 3 open
 
@@ -156,13 +166,6 @@
 | :--- | :--- | :--- | :--- |
 | [#408](https://github.com/espressif/openocd-esp32/pull/408) | tcl/interface: default ESP USB adapter speed to 20 MHz (OCD-1449) | 🟡 Open | 2026-12-26 |
 | [#407](https://github.com/espressif/openocd-esp32/pull/407) | espressif.md: document FreeRTOS thread awareness (OCD-1450) | 🟡 Open | 2026-12-26 |
-
-#### [micropython/micropython](https://github.com/micropython/micropython) — 0 merged · 2 open
-
-| PR | Title | Status | Opened |
-| :--- | :--- | :--- | :--- |
-| [#20216](https://github.com/micropython/micropython/pull/20216) | top: Run codespell only in pre-commit stage. | 🟡 Open | 2026-12-26 |
-| [#20215](https://github.com/micropython/micropython/pull/20215) | py/objnamedtuple: Print JSON as a tuple. | 🟡 Open | 2026-12-26 |
 
 #### [openwrt/openwrt](https://github.com/openwrt/openwrt) — 0 merged · 2 open
 
