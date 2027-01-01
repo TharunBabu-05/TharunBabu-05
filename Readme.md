@@ -27,21 +27,21 @@
 <!-- CONTRIBUTIONS_START -->
 <p align="center">
   <a href="https://github.com/TharunBabu-05?tab=pull-requests">
-    <img src="assets/contributions.svg?v=202612301156" alt="Live contribution telemetry: all authored pull requests" width="100%">
+    <img src="assets/contributions.svg?v=202701011252" alt="Live contribution telemetry: all authored pull requests" width="100%">
   </a>
 </p>
 
-**76 authored pull requests** across **19 repositories** — **26 merged** · **46 open** · **4 closed unmerged**.
+**79 authored pull requests** across **19 repositories** — **30 merged** · **44 open** · **5 closed unmerged**.
 
 | Repository | Merged | Open | Closed | Total |
 | :--- | ---: | ---: | ---: | ---: |
 | [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) | 19 | 0 | 0 | **19** |
 | [microsoft/vscode](https://github.com/microsoft/vscode) | 1 | 12 | 2 | **15** |
 | [arduino/arduino-ide](https://github.com/arduino/arduino-ide) | 0 | 8 | 0 | **8** |
-| [adafruit/circuitpython](https://github.com/adafruit/circuitpython) | 2 | 1 | 1 | **4** |
+| [adafruit/circuitpython](https://github.com/adafruit/circuitpython) | 5 | 0 | 2 | **7** |
 | [micropython/micropython](https://github.com/micropython/micropython) | 0 | 4 | 0 | **4** |
 | [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype) | 0 | 4 | 0 | **4** |
-| [llvm/llvm-project](https://github.com/llvm/llvm-project) | 0 | 3 | 0 | **3** |
+| [llvm/llvm-project](https://github.com/llvm/llvm-project) | 1 | 2 | 0 | **3** |
 | [tinydesk-project/tinydesk](https://github.com/tinydesk-project/tinydesk) | 2 | 0 | 0 | **2** |
 | [espressif/openocd-esp32](https://github.com/espressif/openocd-esp32) | 0 | 2 | 0 | **2** |
 | [openwrt/openwrt](https://github.com/openwrt/openwrt) | 0 | 2 | 0 | **2** |
@@ -54,12 +54,12 @@
 | [priyadarshinir2228/Kernel-Optimisation-for-Encoder](https://github.com/priyadarshinir2228/Kernel-Optimisation-for-Encoder) | 0 | 1 | 0 | **1** |
 | [rizinorg/rizin-testbins](https://github.com/rizinorg/rizin-testbins) | 0 | 1 | 0 | **1** |
 | [TharunBabu-05/RISC-V_CPU](https://github.com/TharunBabu-05/RISC-V_CPU) | 0 | 0 | 1 | **1** |
-| **Total** | **26** | **46** | **4** | **76** |
+| **Total** | **30** | **44** | **5** | **79** |
 
-<sub>Auto-synced from the GitHub API on 2026-12-30 11:56 UTC by <a href="scripts/update_profile.py">scripts/update_profile.py</a>. Includes merged, open (pending review), and closed pull requests.</sub>
+<sub>Auto-synced from the GitHub API on 2027-01-01 12:52 UTC by <a href="scripts/update_profile.py">scripts/update_profile.py</a>. Includes merged, open (pending review), and closed pull requests.</sub>
 
 <details>
-<summary><b>Browse all 76 authored pull requests (merged · open · closed)</b></summary>
+<summary><b>Browse all 79 authored pull requests (merged · open · closed)</b></summary>
 
 #### [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) — 19 merged
 
@@ -118,13 +118,16 @@
 | [#2981](https://github.com/arduino/arduino-ide/pull/2981) | Detect changes to the proxy port | 🟡 Open | 2026-11-16 |
 | [#2980](https://github.com/arduino/arduino-ide/pull/2980) | Preserve full compiler error column numbers | 🟡 Open | 2026-11-16 |
 
-#### [adafruit/circuitpython](https://github.com/adafruit/circuitpython) — 2 merged · 1 open · 1 closed
+#### [adafruit/circuitpython](https://github.com/adafruit/circuitpython) — 5 merged · 2 closed
 
 | PR | Title | Status | Opened |
 | :--- | :--- | :--- | :--- |
-| [#12187](https://github.com/adafruit/circuitpython/pull/12187) | tools/ci_set_matrix, uheap, build: Fix merge-branch CI, uheap build, and duplicate OBJs | 🟡 Open | 2026-12-29 |
+| [#12200](https://github.com/adafruit/circuitpython/pull/12200) | ports: Remove duplicate source and makefile entries | 🟢 Merged | 2026-12-31 |
+| [#12199](https://github.com/adafruit/circuitpython/pull/12199) | uheap: Fix crashes on bytecode functions and deleted dict keys | 🟢 Merged | 2026-12-31 |
+| [#12198](https://github.com/adafruit/circuitpython/pull/12198) | tools/ci_set_matrix: Fix empty build matrix on merge-branch PRs | 🟢 Merged | 2026-12-31 |
 | [#12169](https://github.com/adafruit/circuitpython/pull/12169) | alarm: Document PinAlarm port-specific limits | 🟢 Merged | 2026-12-25 |
 | [#12168](https://github.com/adafruit/circuitpython/pull/12168) | docs: Explain serial REPL access from WSL2 | 🟢 Merged | 2026-12-25 |
+| [#12187](https://github.com/adafruit/circuitpython/pull/12187) | tools/ci_set_matrix, uheap, build: Fix merge-branch CI, uheap build, and duplicate OBJs | 🔴 Closed | 2026-12-29 |
 | [#12186](https://github.com/adafruit/circuitpython/pull/12186) | py/objstr, extmod/modjson: Fix bytes.count, format width, and JSON parsing | 🔴 Closed | 2026-12-29 |
 
 #### [micropython/micropython](https://github.com/micropython/micropython) — 0 merged · 4 open
@@ -145,13 +148,13 @@
 | [#8432](https://github.com/monkeytypegame/monkeytype/pull/8432) | impr(a11y): add accessible names to icon-only buttons (@TharunBabu-05) | 🟡 Open | 2026-09-29 |
 | [#8431](https://github.com/monkeytypegame/monkeytype/pull/8431) | fix(opposite-shift): shift stuck when both shifts are held (@TharunBabu-05) | 🟡 Open | 2026-09-29 |
 
-#### [llvm/llvm-project](https://github.com/llvm/llvm-project) — 0 merged · 3 open
+#### [llvm/llvm-project](https://github.com/llvm/llvm-project) — 1 merged · 2 open
 
 | PR | Title | Status | Opened |
 | :--- | :--- | :--- | :--- |
 | [#256199](https://github.com/llvm/llvm-project/pull/256199) | [clang-format] Fix InsertBraces with configured function-like macros | 🟡 Open | 2026-12-25 |
-| [#256198](https://github.com/llvm/llvm-project/pull/256198) | [clang-format] Keep qualifiers before constructor and destructor names | 🟡 Open | 2026-12-25 |
 | [#256197](https://github.com/llvm/llvm-project/pull/256197) | [clang-format] Do not break function pointer declarator parameters | 🟡 Open | 2026-12-25 |
+| [#256198](https://github.com/llvm/llvm-project/pull/256198) | [clang-format] Keep qualifiers before constructor and destructor names | 🟢 Merged | 2026-12-25 |
 
 #### [tinydesk-project/tinydesk](https://github.com/tinydesk-project/tinydesk) — 2 merged
 
